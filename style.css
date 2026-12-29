@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@400&display=swap');
+
+
+body{
+    background-image:url(images/bgimg.jpg) ;
+    background-blend-mode: screen;
+}
+
+#name{
+    position: relative;
+    height: 100px;
+}
+#name h1{
+    font-size: 50px;
+    position: absolute;
+    top: 50px;
+    left: 1100px;
+}
+.gmail{
+    height: 30px;
+    width: 30px;
+}
+.github{
+    height: 32px;
+    width: 32px;
+}
+
+#intro{
+    font-size: 20px;
+    font-family: "Doto";
+  
+       
+}
