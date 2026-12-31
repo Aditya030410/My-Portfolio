@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Doto:wght@400&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Cutive+Mono&display=swap');
 
 
 body{
@@ -76,11 +76,20 @@ header{
     margin: -80px -80px 0px -80px;
     
 }
-nav a{
+.navbar a{
     font-family: "Charis SIL", serif;
     text-decoration: none;
-    color: white;
-    font-size: 20px;
+    color: beige;
+    font-size: 15px;
+}
+.navbar{
+    display:flex;
+    justify-content: flex end;
+    align-items: center;
+    gap: 20px;
+    padding-left: 1500px;
+    height: 100%;
+    padding-right: 30px;
 }
 .image{
     position: relative;
@@ -158,4 +167,30 @@ iframe{
     background: #780000;
     padding: 10px;
     border-radius: 20px;
+} 
+
+.aboutme {
+    font-size: 24px;
+    font-weight: 1000;
+    font-family:  "Cutive Mono", monospace;
+}
+
+.aboutme a{
+    font-family:  "Cutive Mono", monospace;
+    text-decoration: none;
+}
+
+
+.photorow1{
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+.photorow1 img{width: 250px;
+    border-radius: 12px;
+height: 400px;}
+
+.photorow1 p{
+    flex: 1;
 }
