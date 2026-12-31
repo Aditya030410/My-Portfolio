@@ -87,7 +87,7 @@ header{
     justify-content: flex end;
     align-items: center;
     gap: 20px;
-    padding-left: 1500px;
+    padding-left: 1700px;
     height: 100%;
     padding-right: 30px;
 }
@@ -97,7 +97,7 @@ header{
     width: 50%;
     height: 500px;
     overflow: hidden;
-    border-radius: 5px;
+    border-radius: 10px;
     top: 100px;
     left: 60px;
    transition: 0.5s;
@@ -180,7 +180,6 @@ iframe{
     text-decoration: none;
 }
 
-
 .photorow1{
 display: flex;
 align-items: center;
@@ -189,8 +188,37 @@ gap: 30px;
 
 .photorow1 img{width: 250px;
     border-radius: 12px;
+    border: 8px solid #450920;
 height: 400px;}
 
 .photorow1 p{
     flex: 1;
+}
+
+.photorow2{
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+  
+}
+.photorow2 img{
+    flex-shrink: 0;
+    border-radius: 12px;
+    width: auto;
+    height: 300px;
+  
+}
+
+.photorow3{
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+}
+
+.photorow3 img{
+    flex-shrink: 0;
+    border-radius: 12px;
+    width: auto;
+    height: 300px;
+    
 }
