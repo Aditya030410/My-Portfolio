@@ -189,7 +189,7 @@ gap: 30px;
 .photorow1 img{width: 250px;
     border-radius: 12px;
     border: 8px solid #450920;
-height: 400px;}
+    height: 400px;}
 
 .photorow1 p{
     flex: 1;
@@ -205,7 +205,7 @@ height: 400px;}
     flex-shrink: 0;
     border-radius: 12px;
     width: auto;
-    height: 300px;
+    height: 250px;
   
 }
 
@@ -219,6 +219,58 @@ height: 400px;}
     flex-shrink: 0;
     border-radius: 12px;
     width: auto;
-    height: 300px;
+    height: 250px;
     
+}
+
+.photorow4{
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+}
+
+.photorow4 img{
+    flex-shrink: 0;
+    border-radius: 12px;
+    width: auto;
+    height: 250px;
+}
+
+.photorow5{
+    gap: 40px;
+    overflow-x: auto;
+    display: flex;
+}
+
+.photorow5 img, .photorow5 video {
+    flex-shrink: 0;
+    border-radius: 12px;
+    width: auto;
+    height: 250px;
+}
+
+.photorow5 p{
+    flex: 1;
+    margin: 5px;
+    padding: 5px;
+    
+}
+
+.Games{
+    font-size: 24px;
+    font-weight: 1000;
+    font-family:  "Cutive Mono", monospace;
+    overflow-x: auto;
+}
+.Games img, .Games video{
+    flex-shrink: 0;
+    border-radius: 12px;
+    width: auto;
+    height: 250px;
+
+}
+.gamerow{
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
 }
