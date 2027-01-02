@@ -8,4 +8,9 @@ I knew basic web dev i started smashing my head in different tags in vs code and
 ## Ai declaration
 When i was stuck at some point i used to ask AI to give me tags or instructions on how can i solve this and used to implement that according to my needs :D
 
+## Tech Stack
+HTML 
+CSS
+VSC
+
 <img width="1685" height="1037" alt="image" src="https://github.com/user-attachments/assets/05559597-e591-4e63-9a9e-760943e23428" />
