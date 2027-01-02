@@ -306,3 +306,30 @@ gap: 30px;
     gap: 40px;
     overflow-x: auto;
 }
+.itchlink{
+    color: beige;
+    background: #450920;
+    text-decoration: none;
+    border-radius: 12px;
+    align-self: flex-start;
+    height: fit-content;
+    padding: 5px;
+    margin: 5px;
+    
+}
+
+.songs{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin: 30px 0;
+    
+}
+.songs iframe{
+    height: 200px;
+    width: 100%;
+}
+.songdump{
+    margin-top: 100px;
+}
